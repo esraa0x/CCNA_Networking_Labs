@@ -29,8 +29,8 @@ In this lab, I configured static routing between multiple networks using Cisco r
   ![Configuration of PC1 IP ](Screenshots/configure_PC1_IP.png)
   ![Configuration of PC1 Gateway ](Screenshots/configure_PC1_Gateaway.png)
 #### Configuration of PC2
-  ![Configuration of PC1 IP ](Screenshots/configure_PC2_IP.png)
-  ![Configuration of PC1 Gateway ](Screenshots/configure_PC2_Gateaway.png)
+  ![Configuration of PC2 IP ](Screenshots/configure_PC2_IP.png)
+  ![Configuration of PC2 Gateway ](Screenshots/configure_PC2_Gateaway.png.png)
 ### Configured static routes using the `ip route` command. 
 * Verified routing table using `show ip route`. *
 
