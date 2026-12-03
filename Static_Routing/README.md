@@ -46,7 +46,7 @@ In this lab, I configured static routing between multiple networks using Cisco r
   ![Configuration of Interfaces_R1 ](Screenshots/PING.png)
 
 ## 📁 Lab File
-(Static_Routing_lab.pkt)
+[Lab_File](Static_Routing_lab.pkt)
 
 ## 📚 What I Learned
 - How static routing works.
