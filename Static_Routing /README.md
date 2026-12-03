@@ -12,7 +12,8 @@ In this lab, I configured static routing between multiple networks using Cisco r
 - Cisco Packet Tracer
 
 ## ⚙️ Configuration
-- Assigned IP addresses to router interfaces.
+### Assigned IP addresses to router interfaces.
+  #### Configuration of R1 
 - Configured static routes using the `ip route` command.
 - Verified routing table using `show ip route`.
 
