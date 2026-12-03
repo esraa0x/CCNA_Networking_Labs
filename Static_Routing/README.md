@@ -2,8 +2,7 @@
 
 ## 📌 Overview
 In this lab, I configured static routing between multiple networks using Cisco routers in Packet Tracer.
-#### Topology
-Static_routing/Screenshots/Topology
+![Topology](Screenshots/Topology.png)
 
 ## 🎯 Objectives
 - Configure IP addresses on router interfaces.
