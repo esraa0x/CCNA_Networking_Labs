@@ -31,11 +31,12 @@ The given network is:
 
 Sort the VLANs in descending order, starting with the network that requires the largest number of hosts.
 
-LAN| Required Hosts
-LAN 2| 64
-LAN 1| 45
-LAN 3| 14
-LAN 4| 9
+| LAN | Required Hosts |
+|------|----------------|
+| LAN 2 | 64 |
+| LAN 1 | 45 |
+| LAN 3 | 14 |
+| LAN 4 | 9 |
 
 3. Calculate the Required Subnet Mask
 
@@ -45,11 +46,12 @@ Use the following formula to determine the required number of host bits:
 
 Where "h" represents the number of host bits.
 
-LAN| Required Hosts| Host Bits| Prefix Length| Subnet Mask
-LAN 2| 64| 7| /25| 255.255.255.128
-LAN 1| 45| 6| /26| 255.255.255.192
-LAN 3| 14| 4| /28| 255.255.255.240
-LAN 4| 9| 4| /28| 255.255.255.240
+| LAN | Required Hosts | Host Bits | Prefix Length | Subnet Mask |
+|------|----------------|-----------|---------------|-------------|
+| LAN 2 | 64 | 7 | /25 | 255.255.255.128 |
+| LAN 1 | 45 | 6 | /26 | 255.255.255.192 |
+| LAN 3 | 14 | 4 | /28 | 255.255.255.240 |
+| LAN 4 | 9 | 4 | /28 | 255.255.255.240 |
 
 4. Allocate IP Addresses
 
@@ -57,11 +59,12 @@ Start allocating subnets from the original network address ("192.168.5.0"), begi
 
 Each new subnet starts at the next available network address after the previous subnet's broadcast address.
 
-LAN| Network Address| First Usable IP| Last Usable IP| Broadcast Address
-LAN 2| 192.168.5.0/25| 192.168.5.1| 192.168.5.126| 192.168.5.127
-LAN 1| 192.168.5.128/26| 192.168.5.129| 192.168.5.190| 192.168.5.191
-LAN 3| 192.168.5.192/28| 192.168.5.193| 192.168.5.206| 192.168.5.207
-LAN 4| 192.168.5.208/28| 192.168.5.209| 192.168.5.222| 192.168.5.223
+| LAN | Network Address | First Usable IP | Last Usable IP | Broadcast Address |
+|------|-----------------|-----------------|----------------|-------------------|
+| LAN 2 | 192.168.5.0/25 | 192.168.5.1 | 192.168.5.126 | 192.168.5.127 |
+| LAN 1 | 192.168.5.128/26 | 192.168.5.129 | 192.168.5.190 | 192.168.5.191 |
+| LAN 3 | 192.168.5.192/28 | 192.168.5.193 | 192.168.5.206 | 192.168.5.207 |
+| LAN 4 | 192.168.5.208/28 | 192.168.5.209 | 192.168.5.222 | 192.168.5.223 |
 
 5. Verify the Subnet Allocation
 
@@ -100,7 +103,6 @@ enable each interface `noshutdown`
 ![Configuration_Of_PC1](Screenshots/configuration%20of%20pc4.png)
 
 ## Verification
-![Verification](Screenshots/verfication.png)
-
+![Verification](Screenshots/verfication%20using%20ping.png)
 ## 📁 Lab File
 [Download Packet Tracer File](VLSM_Lab.pkt)
