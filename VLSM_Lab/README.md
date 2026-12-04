@@ -103,6 +103,6 @@ enable each interface `noshutdown`
 ![Configuration_Of_PC1](Screenshots/configuration%20of%20pc4.png)
 
 ## Verification
-![Verification](Screenshots/verfication%20using%20ping.png)
+![Verification](Screenshots/Verfication%20using%20ping%20.png)
 ## 📁 Lab File
 [Download Packet Tracer File](VLSM_Lab.pkt)
