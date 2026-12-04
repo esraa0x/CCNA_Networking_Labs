@@ -4,7 +4,7 @@
 ## 📌 Overview
 This lab focuses on implementing variable length subnet masking (VLSM) to divide a network into multiple subnets based on different host requirements. It includes calculating subnet masks , assigning IP addresses and configuring the network to ensure  proper communication between devices
 
- ![Network Topology](Screenshots/topology.png)
+ ![Network Topology](Screenshots/Topology.png)
 
 ## 🎯 Objectives
 - Calculating VLSM 
@@ -100,7 +100,7 @@ enable each interface `noshutdown`
 ![Configuration_Of_PC1](Screenshots/configuration%20of%20pc4.png)
 
 ## Verification
-![Verification](Screenshots/verification.png)
+![Verification](Screenshots/verfication.png)
 
 ## 📁 Lab File
 [Download Packet Tracer File](VLSM_Lab.pkt)
